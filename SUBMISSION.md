@@ -2,21 +2,21 @@
 
 ## Firebase provisioning status — 2026-12-01 (MYT)
 
-The following deployment status was reported by the project operator. This documentation update did not independently query Firebase or perform cloud provisioning.
+Status observed during this task on 2026-12-01 (MYT). Hosting deployment and HTTP availability were checked; the Remote Config template was read back from Firebase. AI Logic provisioning and Firestore API/database setup remain blocked.
 
 | Component | Current status | Evidence needed to advance |
 | --- | --- | --- |
-| Firebase project | Created: `ace-recovery-observer-pair` | Confirm the intended project in the active Firebase session |
+| Firebase project | Created: `ace-recovery-observer-pair`; current CLI login is `corwinlim@gmail.com` | Confirm the intended project in the active Firebase session |
 | Registered Web App | Created; live AI runtime not verified | Verify its configuration matches this project without publishing private tokens |
 | Firebase AI Logic initialization | **BLOCKED: `TOS_REQUIRED` still returned** | Successful initialization for this project and a genuine SDK inference result |
-| Terms acceptance | Operator reports accepting the terms in the signed-in account; the initialization error persists | Establish whether the backend recognizes acceptance for the intended account/project; the cause is not yet established |
-| Firestore API | Not enabled | Successful API enablement in the intended project |
+| Terms acceptance | Operator reports accepting the terms in `corwinlim@gmail.com`; Firebase initialization still returns `TOS_REQUIRED` | Establish why the backend still rejects provisioning for this account/project; the cause is not yet established |
+| Firestore API | `firestore:databases:list` returns HTTP 403 because the API is disabled or not used | Successful API enablement in the intended project |
 | Firestore database | Not created/completed | Database creation and rules deployment receipts |
 | Firebase Hosting | Synthetic demo preview deployed at `https://ace-recovery-observer-pair.web.app` (HTTP 200); no live Firebase client configuration | Configure Firebase AI Logic and production App Check, then deploy a connected build |
 | App Check / Authentication | Client integration is present; production provider and anonymous sign-in are not enabled or runtime-verified | Configure provider and anonymous auth; verify real tokens and auth behavior |
-| Remote Config | Template with the allowlisted cloud fallback parameter deployed | Verify fetch/activate from the connected web app |
+| Remote Config | Template deployed and read back as version 1 with `observer_cloud_model` | Verify fetch/activate from the connected web app after Firebase config is enabled |
 
-The existing `.firebaserc` already sets `ace-recovery-observer-pair` as the default project. Source files, rules and templates are implementation artifacts, not proof of enabled services, deployed rules, successful inference or a submitted competition entry. Accepting terms in the UI does not by itself resolve a continuing `TOS_REQUIRED` response.
+The existing `.firebaserc` already sets `ace-recovery-observer-pair` as the default project. The hosted preview is built without Firebase client configuration, so its AI explanation is deterministic demo text. Source files, rules and templates are implementation artifacts, not proof of enabled services, deployed rules, successful inference or a submitted competition entry. Accepting terms in the UI does not by itself resolve a continuing `TOS_REQUIRED` response.
 
 ### Next verification steps
 
