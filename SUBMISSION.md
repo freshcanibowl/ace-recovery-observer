@@ -1,5 +1,39 @@
 # ACE Recovery Observer — submission materials
 
+## Firebase provisioning status — 2026-12-01 (MYT)
+
+The following deployment status was reported by the project operator. This documentation update did not independently query Firebase or perform cloud provisioning.
+
+| Component | Current status | Evidence needed to advance |
+| --- | --- | --- |
+| Firebase project | Created: `ace-recovery-observer-pair` | Confirm the intended project in the active Firebase session |
+| Registered Web App | Created; live AI runtime not verified | Verify its configuration matches this project without publishing private tokens |
+| Firebase AI Logic initialization | **BLOCKED: `TOS_REQUIRED` still returned** | Successful initialization for this project and a genuine SDK inference result |
+| Terms acceptance | Operator reports accepting the terms in the signed-in account; the initialization error persists | Establish whether the backend recognizes acceptance for the intended account/project; the cause is not yet established |
+| Firestore API | Not enabled | Successful API enablement in the intended project |
+| Firestore database | Not created/completed | Database creation and rules deployment receipts |
+| Firebase Hosting | Deployment not completed; no verified hosted release | Successful build, deployment receipt and an accessible deployed application |
+| App Check / Authentication / Remote Config | Live configuration and operation not verified by this update | Service-specific configuration and runtime evidence |
+
+The existing `.firebaserc` already sets `ace-recovery-observer-pair` as the default project. Source files, rules and templates are implementation artifacts, not proof of enabled services, deployed rules, successful inference or a submitted competition entry. Accepting terms in the UI does not by itself resolve a continuing `TOS_REQUIRED` response.
+
+### Next verification steps
+
+1. Confirm the active Firebase account, selected project and registered Web App refer to `ace-recovery-observer-pair`. Retain the exact initialization error and timestamp. Do not publish access tokens, service-account keys or App Check debug tokens.
+2. Resolve `TOS_REQUIRED` through the official Firebase setup flow; if it persists, retain the error for support rather than assuming terms acceptance has propagated. This update does not identify the root cause.
+3. Enable the Firestore API in the intended project, create the database and deploy/review the existing rules; verify each step separately.
+4. Complete and verify the app's App Check and other required service configuration. Build the web app, deploy Hosting and verify the resulting URL. Hosting deployment must be assessed separately from AI Logic initialization.
+5. Capture actual SDK-reported inference source and behavior before claiming on-device, cloud or automatic fallback success. A successful Python synthetic test or deterministic demo explanation cannot substitute for Firebase runtime evidence.
+
+**Gate:** GO for documentation and further setup investigation; HOLD for cloud runtime and deployment claims. Recovery authorization and clinical/production release remain **NO_GO**.
+
+| Why Continue | Stop / Kill Criteria |
+| --- | --- |
+| Project and Web App have been created | Stop promotion if initialization still returns `TOS_REQUIRED` |
+| Source and deployment configuration are available for verification | Do not mark database, rules or Hosting as deployed without their receipts |
+| Synthetic demo can explain the intended workflow | Do not present deterministic demo text as live Firebase inference |
+
+
 ## Project description
 
 ACE Recovery Observer is a Chrome web app for reviewing ambiguous workflow recovery states. It presents read-only synthetic evidence, explains the limits of each observation with Firebase AI Logic hybrid inference, and keeps every recovery decision with a human reviewer. Its value is a clear, low-friction way to understand uncertainty without turning a local status into false proof that an external action completed.
@@ -28,7 +62,7 @@ This is a synthetic engineering prototype, not a clinical application. No real p
 ## Project links
 
 - Source repository: https://github.com/freshcanibowl/ace-recovery-observer
-- Hosted web app: Pending Firebase AI Logic and App Check provisioning
+- Hosted web app: Not deployed. Project/Web App created; AI Logic still returns `TOS_REQUIRED`; Firestore API is not enabled and database setup is incomplete. App Check runtime is unverified.
 - Public English demo video (3 minutes maximum): `ADD_PUBLIC_YOUTUBE_URL`
 - Platform: Web (Chrome)
 - License: Apache-2.0
