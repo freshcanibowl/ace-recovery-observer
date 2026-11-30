@@ -65,6 +65,10 @@ npm run dev
 
 The interface runs without Firebase in demo mode. Demo explanations are deterministic text and do not make an AI call. To use live Firebase services, configure the Firebase values, App Check, AI Logic, Anonymous Authentication, Firestore, and Remote Config described below.
 
+## Hosted preview
+
+https://ace-recovery-observer-pair.web.app is the current synthetic demo build. It does not include Firebase client configuration, so the AI button shows a clearly labeled demo explanation. The live Firebase AI Logic path is present in source but is not active in this preview yet.
+
 ## Firebase setup
 
 1. Create a Firebase project and register a Web app. Use the values from its web configuration in `web/.env.local`.
