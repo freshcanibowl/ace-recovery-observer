@@ -1,0 +1,10 @@
+{
+  "conditions": [],
+  "parameters": {
+    "observer_cloud_model": {
+      "defaultValue": { "value": "gemini-3.5-flash-lite" },
+      "description": "Allowlisted cloud fallback model for synthetic observation explanations.",
+      "valueType": "STRING"
+    }
+  }
+}

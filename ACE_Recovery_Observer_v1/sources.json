@@ -1,0 +1,74 @@
+[
+  {
+    "id": "KDIGO-CKD",
+    "version": "2024",
+    "publication": "final",
+    "url": "https://kdigo.org/guidelines/cKD-Evaluation-and-Management/",
+    "scope_candidate": "CKD evaluation and management",
+    "source_metadata_verified": true,
+    "checked": "2026-11-27",
+    "full_document_sha256": null,
+    "clinical_review": null,
+    "execution_allowed": false
+  },
+  {
+    "id": "KDIGO-MEDS",
+    "version": "2027-draft",
+    "publication": "draft",
+    "url": "https://kdigo.org/guidelines/cKD-Evaluation-and-Management/",
+    "scope_candidate": "Medication focused update",
+    "source_metadata_verified": true,
+    "checked": "2026-11-27",
+    "full_document_sha256": null,
+    "clinical_review": null,
+    "execution_allowed": false
+  },
+  {
+    "id": "MY-CKD",
+    "version": "2018",
+    "publication": "final",
+    "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG%20Management%20of%20Chronic%20Kidney%20%20Disease%20Second%20Edition.pdf",
+    "scope_candidate": "Adult CKD",
+    "source_metadata_verified": true,
+    "checked": "2026-11-27",
+    "full_document_sha256": null,
+    "clinical_review": null,
+    "execution_allowed": false
+  },
+  {
+    "id": "MY-CKM",
+    "version": "2025",
+    "publication": "final",
+    "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG_Conservative_Kidney_Management.pdf",
+    "scope_candidate": "Advanced CKD",
+    "source_metadata_verified": true,
+    "checked": "2026-11-27",
+    "full_document_sha256": null,
+    "clinical_review": null,
+    "execution_allowed": false
+  },
+  {
+    "id": "MY-NEPH",
+    "version": "2025",
+    "publication": "final",
+    "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/perkhidmatan-perubatan/NEPHROLOGY_SERVICES_OPERATIONAL_POLICY_3RD_EDITION_OCT_2025.pdf",
+    "scope_candidate": "Service operations",
+    "source_metadata_verified": true,
+    "checked": "2026-11-27",
+    "full_document_sha256": null,
+    "clinical_review": null,
+    "execution_allowed": false
+  },
+  {
+    "id": "KDIGO-ANEMIA",
+    "version": "2026",
+    "publication": "final",
+    "url": "https://kdigo.org/citations/",
+    "scope_candidate": "CKD anemia",
+    "source_metadata_verified": true,
+    "checked": "2026-11-27",
+    "full_document_sha256": null,
+    "clinical_review": null,
+    "execution_allowed": false
+  }
+]

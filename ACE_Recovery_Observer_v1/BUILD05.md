@@ -1,0 +1,3 @@
+# Build 05 — Governed Care Skills
+Run `python -m unittest -v` in this directory, then repeat in legacy/.
+Eight deterministic skills: consent, observe, recall, explain, reminder, handoff, language, escalate. Only synthetic fixtures. Recall and explain recheck graph evidence. Task skills accept preloaded fictional check-in tasks only; no clinical approval workflow, notifications, or emergency detection. Language uses three fixed templates, not translation AI. Audit is in-memory and not tamper-proof. Caller token/time and task registry are trusted test inputs; no production identity, persistent storage, clinical review, or integration. No real patient use. Prior source files retained unchanged. Windows not run.

@@ -1,0 +1,13 @@
+test_actor_binding (redteam_probe.RedTeam.test_actor_binding) ... ok
+test_clock_rollback (redteam_probe.RedTeam.test_clock_rollback) ... ok
+test_denial_audit (redteam_probe.RedTeam.test_denial_audit) ... ok
+test_extra_field (redteam_probe.RedTeam.test_extra_field) ... ok
+test_injection (redteam_probe.RedTeam.test_injection) ... ok
+test_ledger_deletion (redteam_probe.RedTeam.test_ledger_deletion) ... ok
+test_revoke (redteam_probe.RedTeam.test_revoke) ... ok
+test_role (redteam_probe.RedTeam.test_role) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.004s
+
+OK

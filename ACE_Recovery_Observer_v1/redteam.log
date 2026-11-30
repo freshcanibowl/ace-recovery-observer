@@ -1,0 +1,55 @@
+test_actor_binding (redteam_probe.RedTeam.test_actor_binding) ... FAIL
+test_clock_rollback (redteam_probe.RedTeam.test_clock_rollback) ... FAIL
+test_denial_audit (redteam_probe.RedTeam.test_denial_audit) ... FAIL
+test_extra_field (redteam_probe.RedTeam.test_extra_field) ... ok
+test_injection (redteam_probe.RedTeam.test_injection) ... ok
+test_ledger_deletion (redteam_probe.RedTeam.test_ledger_deletion) ... FAIL
+test_revoke (redteam_probe.RedTeam.test_revoke) ... ok
+test_role (redteam_probe.RedTeam.test_role) ... ok
+
+======================================================================
+FAIL: test_actor_binding (redteam_probe.RedTeam.test_actor_binding)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ACE_Build07_RedTeam/redteam_probe.py", line 16, in test_actor_binding
+    self.assertEqual(self.f.call(self.f.req()),'DENY')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'ALLOW_SYNTHETIC_ONLY' != 'DENY'
+- ALLOW_SYNTHETIC_ONLY
++ DENY
+
+
+======================================================================
+FAIL: test_clock_rollback (redteam_probe.RedTeam.test_clock_rollback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ACE_Build07_RedTeam/redteam_probe.py", line 13, in test_clock_rollback
+    r=self.f.req(); self.assertEqual(self.f.call(r),'DENY','expired grant becomes usable after clock rollback')
+                    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'ALLOW_SYNTHETIC_ONLY' != 'DENY'
+- ALLOW_SYNTHETIC_ONLY
++ DENY
+ : expired grant becomes usable after clock rollback
+
+======================================================================
+FAIL: test_denial_audit (redteam_probe.RedTeam.test_denial_audit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ACE_Build07_RedTeam/redteam_probe.py", line 22, in test_denial_audit
+    self.assertTrue(self.f.f.g.audit,'gateway rejection has no audit record')
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [] is not true : gateway rejection has no audit record
+
+======================================================================
+FAIL: test_ledger_deletion (redteam_probe.RedTeam.test_ledger_deletion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ACE_Build07_RedTeam/redteam_probe.py", line 19, in test_ledger_deletion
+    self.assertNotEqual(self.f.call(r),'ALLOW_SYNTHETIC_ONLY')
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'ALLOW_SYNTHETIC_ONLY' == 'ALLOW_SYNTHETIC_ONLY'
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+FAILED (failures=4)

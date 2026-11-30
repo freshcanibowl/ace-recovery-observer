@@ -1,0 +1,4 @@
+# Build 07.1 — bounded local remediation
+96 original tests + 4 new regression tests + 8 unchanged redteam probes pass locally. Windows 07.0 user log confirms 96 pass and 4 of 8 redteam failures. Windows 07.1 not run.
+
+Changes: instance-local time highwater, explicit fixture actor allowlist, instance-local seen-event set, status-only gateway audit and denial entry in skill audit. These address the exact reproduced cases, not the full threat classes. Time remains caller-supplied; restart loses highwater and seen set; database rollback/deletion across restart remains unprotected; fixture actor shared by both services; no production delegation; audit is volatile and lacks reason codes. No atomic outbox, network or clinical validation. Release NO_GO. Original redteam probe unchanged. Baseline runner sends unittest output to stdout and requires 100 tests; separately run redteam_probe (8 tests).

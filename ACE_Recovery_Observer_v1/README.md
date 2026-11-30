@@ -1,0 +1,4 @@
+# ACE Medical Intelligence Build 02
+Independent Python prototype, Python 3.10+, no dependencies. Run `python -m unittest -v` and `cd legacy && python -m unittest -v` separately.
+Sources.json contains official source metadata checked 2026-11-27, not full-text ingestion, not clinical rules. No real source document hash or clinician approval is claimed. Review binding uses HMAC with synthetic fixture keys, not identity-bound clinical signatures. In-memory registry, revocation and conflict flags are manually set; no durable trust store, automatic conflict detection, authenticated identity, patient authorization or integration. Only synthetic research is allowed. Legacy Build01 preserved unchanged. No real patient data.
+Next: licensed document acquisition, immutable persistence, authenticated reviewer identities, scoped extraction and independent clinical review. Drafts must remain quarantined. Never auto-select between conflicting local and international guidelines.

@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /observations/{observationId} {
+      allow create: if request.auth != null
+        && request.resource.data.ownerUid == request.auth.uid
+        && request.resource.data.keys().hasOnly([
+          'ownerUid', 'classification', 'snapshotId', 'source', 'createdAt', 'releaseGate'
+        ])
+        && request.resource.data.classification is string
+        && request.resource.data.snapshotId is string
+        && request.resource.data.source == 'synthetic_demo'
+        && request.resource.data.releaseGate == 'NO_GO';
+      allow read, update, delete: if false;
+    }
+  }
+}

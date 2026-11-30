@@ -1,0 +1,2 @@
+# Build 07.6 — routing candidate and red team
+Synthetic only. MandatoryGateway is a composition facade, not an enforced process boundary. Legacy objects remain callable. Recovery, key rotation and external authority are not implemented. Original tests retained. Run run_gate.py for baseline; run python -m unittest -v authority_probe for negative security probes. A failed probe blocks release. No patient data or deployment.

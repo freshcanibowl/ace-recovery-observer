@@ -1,0 +1,14 @@
+
+--- STDERR ---
+test_authority_changes_between_reads (__main__.RecoveryObserverTests.test_authority_changes_between_reads) ... ok
+test_bad_witness (__main__.RecoveryObserverTests.test_bad_witness) ... ok
+test_idle (__main__.RecoveryObserverTests.test_idle) ... ok
+test_intent (__main__.RecoveryObserverTests.test_intent) ... ok
+test_local_done_finish_failed (__main__.RecoveryObserverTests.test_local_done_finish_failed) ... ok
+test_outbox_deleted (__main__.RecoveryObserverTests.test_outbox_deleted) ... ok
+test_pending_without_journal (__main__.RecoveryObserverTests.test_pending_without_journal) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.018s
+
+OK

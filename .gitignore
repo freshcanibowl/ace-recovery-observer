@@ -1,0 +1,7 @@
+web/node_modules/
+web/dist/
+web/.env.local
+web/.env.*.local
+.firebase/
+firebase-debug.log
+firestore-debug.log
