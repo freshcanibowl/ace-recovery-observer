@@ -27,8 +27,8 @@ This is a synthetic engineering prototype, not a clinical application. No real p
 
 ## Project links
 
-- Source repository: `ADD_PUBLIC_GITHUB_OR_GITLAB_URL`
-- Hosted web app: `ADD_FIREBASE_HOSTING_URL`
+- Source repository: https://github.com/freshcanibowl/ace-recovery-observer
+- Hosted web app: Pending Firebase AI Logic and App Check provisioning
 - Public English demo video (3 minutes maximum): `ADD_PUBLIC_YOUTUBE_URL`
 - Platform: Web (Chrome)
 - License: Apache-2.0
