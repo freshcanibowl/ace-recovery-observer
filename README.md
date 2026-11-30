@@ -4,6 +4,40 @@
 
 ACE Recovery Observer helps a reviewer understand the limits of evidence in an ambiguous workflow state. Select a synthetic scenario, inspect its local journal and witness summary, and ask Firebase AI Logic to explain the observed classification in plain language. It never authorizes recovery, clears a pending flag, retries, replays, or finishes an action.
 
+## Firebase provisioning status — 2026-12-01 (MYT)
+
+The following deployment status was reported by the project operator. This documentation update did not independently query Firebase or perform cloud provisioning.
+
+| Component | Current status | Evidence needed to advance |
+| --- | --- | --- |
+| Firebase project | Created: `ace-recovery-observer-pair` | Confirm the intended project in the active Firebase session |
+| Registered Web App | Created; live AI runtime not verified | Verify its configuration matches this project without publishing private tokens |
+| Firebase AI Logic initialization | **BLOCKED: `TOS_REQUIRED` still returned** | Successful initialization for this project and a genuine SDK inference result |
+| Terms acceptance | Operator reports accepting the terms in the signed-in account; the initialization error persists | Establish whether the backend recognizes acceptance for the intended account/project; the cause is not yet established |
+| Firestore API | Not enabled | Successful API enablement in the intended project |
+| Firestore database | Not created/completed | Database creation and rules deployment receipts |
+| Firebase Hosting | Deployment not completed; no verified hosted release | Successful build, deployment receipt and an accessible deployed application |
+| App Check / Authentication / Remote Config | Live configuration and operation not verified by this update | Service-specific configuration and runtime evidence |
+
+The existing `.firebaserc` already sets `ace-recovery-observer-pair` as the default project. Source files, rules and templates are implementation artifacts, not proof of enabled services, deployed rules, successful inference or a submitted competition entry. Accepting terms in the UI does not by itself resolve a continuing `TOS_REQUIRED` response.
+
+### Next verification steps
+
+1. Confirm the active Firebase account, selected project and registered Web App refer to `ace-recovery-observer-pair`. Retain the exact initialization error and timestamp. Do not publish access tokens, service-account keys or App Check debug tokens.
+2. Resolve `TOS_REQUIRED` through the official Firebase setup flow; if it persists, retain the error for support rather than assuming terms acceptance has propagated. This update does not identify the root cause.
+3. Enable the Firestore API in the intended project, create the database and deploy/review the existing rules; verify each step separately.
+4. Complete and verify the app's App Check and other required service configuration. Build the web app, deploy Hosting and verify the resulting URL. Hosting deployment must be assessed separately from AI Logic initialization.
+5. Capture actual SDK-reported inference source and behavior before claiming on-device, cloud or automatic fallback success. A successful Python synthetic test or deterministic demo explanation cannot substitute for Firebase runtime evidence.
+
+**Gate:** GO for documentation and further setup investigation; HOLD for cloud runtime and deployment claims. Recovery authorization and clinical/production release remain **NO_GO**.
+
+| Why Continue | Stop / Kill Criteria |
+| --- | --- |
+| Project and Web App have been created | Stop promotion if initialization still returns `TOS_REQUIRED` |
+| Source and deployment configuration are available for verification | Do not mark database, rules or Hosting as deployed without their receipts |
+| Synthetic demo can explain the intended workflow | Do not present deterministic demo text as live Firebase inference |
+
+
 ## What changed in this build
 
 This submission wraps the user-supplied ACE Recovery Observer v1 Python evidence package in a Chrome-first web experience. It adds Firebase AI Logic hybrid inference, App Check setup, Firebase Remote Config model labeling, anonymous Firebase Authentication, and an optional Firestore record for synthetic audit metadata. The frozen Python package remains in `ACE_Recovery_Observer_v1/` and its source is not changed by this web build.
