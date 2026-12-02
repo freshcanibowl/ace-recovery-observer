@@ -1,0 +1,49 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #102220;
+  background: #faf7f0;
+  --teal: #07534e;
+  --sage: #e4edd8;
+  --line: #a6b492;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { margin: 0 }
+main { max-width: 1440px; margin: auto; padding: 28px clamp(18px, 3vw, 48px) 48px }
+header { border-bottom: 4px solid var(--line); padding-bottom: 23px; margin-bottom: 32px }
+.brand { color: var(--teal); font-size: clamp(23px, 3vw, 39px); letter-spacing: -.03em }
+.brand span { color: #536b45 }
+h1, h2, p { margin: 0 }
+h1 { font-size: clamp(44px, 6vw, 72px); letter-spacing: -.06em; margin: 20px 0 5px }
+header p { font-size: clamp(17px, 2vw, 26px) }
+.panels { display: grid; grid-template-columns: 1.08fr 1fr; gap: 24px; align-items: stretch }
+.panel { background: #fff; border-radius: 22px; padding: clamp(18px, 2.5vw, 34px); box-shadow: 0 1px 5px #17342013; min-width: 0 }
+.handoff { background: var(--sage); display: flex; flex-direction: column }
+h2 { font-size: clamp(28px, 3.5vw, 46px); letter-spacing: -.05em; margin-bottom: 18px }
+label { display: block; font-weight: 700; margin: 12px 0 6px }
+small, .muted { color: #3e514a; font-weight: 400 }
+.muted { margin: 10px 0; font-size: 15px }
+button, input, select, textarea, summary { font: inherit }
+button, input, select, textarea { min-height: 45px; border: 1px solid #798882; border-radius: 10px; padding: 10px 14px; background: #fff; color: inherit }
+input:not([type=checkbox]), select, textarea, form button, .panel > button { width: 100% }
+textarea { resize: vertical; display: block }
+button, summary { cursor: pointer; font-weight: 750 }
+button { border: 2px solid var(--teal); color: var(--teal) }
+button:disabled { opacity: .55; cursor: default }
+button:not(:disabled):hover { filter: brightness(.93) }
+:focus-visible { outline: 3px solid #8e5300; outline-offset: 3px }
+.primary { background: var(--teal); color: #fff }
+.sage { background: #d4e0c3; border-color: #d4e0c3 }
+form button, .panel > button, #suggestion { margin-top: 10px }
+details { border: 2px solid var(--teal); border-radius: 10px; padding: 10px 14px }
+details p, details button { margin-top: 8px }
+ul { list-style: none; padding: 0; margin: 6px 0 22px; display: grid; gap: 12px }
+li { background: #fff; border-radius: 14px; padding: 14px; overflow-wrap: anywhere }
+li label { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start; font-weight: 400 }
+input[type=checkbox] { min-height: 0; width: 24px; height: 24px; accent-color: var(--teal); margin: 2px 0 }
+li strong, li small { display: block; margin-bottom: 3px }
+li button { margin: 8px 0 0 36px }
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: auto }
+#status:not(:empty) { margin-top: 10px }
+pre { white-space: pre-wrap; overflow-wrap: anywhere }
+@media (max-width: 720px) { .panels { grid-template-columns: 1fr } }
