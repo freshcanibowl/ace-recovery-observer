@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf7f0">
+<title>Today's care | AI Missy Elderly Care</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand"><strong>AI Missy</strong><span> / Elderly Care</span></div>
+    <h1>Today’s care</h1>
+    <p>Keep a daily note and choose what to share with the next caregiver.</p>
+  </header>
+  <div class="panels">
+    <section class="panel" aria-labelledby="note-title">
+      <h2 id="note-title">Add a daily note</h2>
+      <form id="note-form">
+        <label for="category">Category</label>
+        <select id="category" name="category"></select>
+        <label for="note">Note</label>
+        <textarea id="note" name="note" rows="3" maxlength="500" required placeholder="Write today’s update here…"></textarea>
+        <label for="next">Next action <small>(optional)</small></label>
+        <input id="next" name="next" maxlength="180" placeholder="e.g. Ask if they’d like company tomorrow">
+        <button class="primary" type="submit">Save note</button>
+      </form>
+      <p class="muted">Saved in this browser. Use fictional notes in the competition demo.</p>
+      <button id="prepare" class="sage">Prepare on-device AI</button>
+      <button id="shorten" hidden>Suggest a shorter note</button>
+      <div id="suggestion" hidden>
+        <p id="suggestion-text"></p>
+        <button id="use-suggestion">Use suggestion</button>
+      </div>
+      <p id="ai-status" class="muted" role="status"></p>
+      <details>
+        <summary>Demo only · Hybrid inference</summary>
+        <p>Runs a fixed fictional note through Firebase. The SDK may send this example to the cloud.</p>
+        <button id="probe">Run hybrid demo</button>
+        <pre id="probe-output" role="status" hidden></pre>
+        <button id="receipt" hidden>Download demo receipt</button>
+      </details>
+    </section>
+    <section class="panel handoff" aria-labelledby="handoff-title">
+      <h2 id="handoff-title">Caregiver handoff</h2>
+      <p class="muted">Select notes, review the handoff, then copy it.</p>
+      <ul id="entries"></ul>
+      <div class="actions">
+        <button class="primary" id="preview">Preview</button>
+        <button id="copy" disabled>Copy</button>
+      </div>
+      <label for="handoff" id="handoff-label" hidden>Handoff preview</label>
+      <textarea id="handoff" rows="6" readonly hidden></textarea>
+      <p id="status" role="status"></p>
+    </section>
+  </div>
+</main>
+<script type="module" src="/main.mjs"></script>
+</body>
+</html>
