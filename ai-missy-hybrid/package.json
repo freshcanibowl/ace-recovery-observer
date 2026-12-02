@@ -6,7 +6,9 @@
     "test": "node --test",
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
-    "preview": "vite preview --host 127.0.0.1"
+    "preview": "vite preview --host 127.0.0.1",
+    "check:ai-config": "node check-ai-config.mjs",
+    "build:ai": "npm run check:ai-config && vite build"
   },
   "keywords": [],
   "author": "",
